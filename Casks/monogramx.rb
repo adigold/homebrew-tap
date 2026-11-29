@@ -6,14 +6,13 @@ cask "monogramx" do
   version "0.5.0"
   sha256 "0c4de9908fc242551de4904585df6e83cef281008d2348759096339d1efe75c1"
 
-  url "https://github.com/adigold/MonoGramX-updates/releases/download/v#{version}/MonoGramX-#{version}.zip",
-      verified: "github.com/adigold/MonoGramX-updates/"
+  url "https://github.com/adigold/MonoGramX-updates/releases/download/v#{version}/MonoGramX-#{version}.zip"
   name "MonoGramX"
   desc "Mac app for the Monogram Creative Console"
   homepage "https://monogramx.adigoldstein.com"
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "MonoGramX.app"
