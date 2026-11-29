@@ -3,8 +3,8 @@
 # The app needs a free serial the first time it opens: https://monogramx.adigoldstein.com/?get
 # It updates itself after that, so version and sha256 here only matter for new installs.
 cask "monogramx" do
-  version "0.5.0"
-  sha256 "0c4de9908fc242551de4904585df6e83cef281008d2348759096339d1efe75c1"
+  version "0.5.1"
+  sha256 "7526c01a22a8cc41247343713f92a6ba15f114bc01ae405385c193dfce2162db"
 
   url "https://github.com/adigold/MonoGramX-updates/releases/download/v#{version}/MonoGramX-#{version}.zip"
   name "MonoGramX"
