@@ -1,6 +1,6 @@
 cask "goldigrid" do
-  version "0.2.30"
-  sha256 "b909809229f91c995d9b2ab2d85a734da000423a7a6431f2854c837c8389a0d9"
+  version "0.2.31"
+  sha256 "ea8ded7d333f027ec49f7f9e51c1fe5e65791c44db43e942c7af139d21d9bcc1"
 
   url "https://goldigrid.com/download/GoldiGrid-#{version}.dmg"
   name "GoldiGrid"
