@@ -1,15 +1,15 @@
 # Homebrew cask for MonoGramX, the Mac app for the Monogram Creative Console.
 #   brew install adigold/tap/monogramx
-# The app needs a free serial the first time it opens: https://monogramx.adigoldstein.com/?get
+# The app needs a free serial the first time it opens: https://monogramx.app/?get
 # It updates itself after that, so version and sha256 here only matter for new installs.
 cask "monogramx" do
-  version "0.5.1"
-  sha256 "7526c01a22a8cc41247343713f92a6ba15f114bc01ae405385c193dfce2162db"
+  version "0.5.3"
+  sha256 "8510baed3587d6d8379dcace0f3671dac3b0a7f1031770154374d353584f52a8"
 
   url "https://github.com/adigold/MonoGramX-updates/releases/download/v#{version}/MonoGramX-#{version}.zip"
   name "MonoGramX"
   desc "Mac app for the Monogram Creative Console"
-  homepage "https://monogramx.adigoldstein.com"
+  homepage "https://monogramx.app"
 
   auto_updates true
   depends_on macos: :sonoma
@@ -19,7 +19,7 @@ cask "monogramx" do
 
   caveats <<~EOS
     MonoGramX needs a free serial number the first time you open it.
-    Get yours by email here: https://monogramx.adigoldstein.com/?get
+    Get yours by email here: https://monogramx.app/?get
   EOS
 
   zap trash: [
